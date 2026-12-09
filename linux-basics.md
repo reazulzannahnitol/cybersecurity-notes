@@ -24,7 +24,7 @@ cat >> add some text at end - appending text at end (ctrl+D to go back to comman
 echo "hello world" - it prints texts 
 echo "Hello" >> nt.txt - add some texts in a text file
 echo "Hello" > nt.txt - replace completely texts in a text file
-nano nt.txt - we can use this text file as text file right inside terminal (ctrl+O) to save and then (ctrl+x) to exit nano
+nano nt.txt - we can edit text file right inside terminal (ctrl+O) to save and then (ctrl+x) to exit nano
 mousepad - open a text editor outside of terminal like notepad
 ./filename.txt - to run or execute a file or script
 bash filename.txt - can run or execute a script without permission
