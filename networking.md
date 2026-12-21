@@ -1,5 +1,6 @@
 ifconfig - show active network information
 ip addr - show active network information (modern)
+ip -br addr - show interfaces and IP addresses in a simpler format.
 ip route - Shows routing information and the default gateway.
 netstat -a - Shows active and listening network connections.
 iwconfig - check wireless devices information like router
