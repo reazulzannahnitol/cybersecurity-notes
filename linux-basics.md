@@ -28,6 +28,7 @@ nano nt.txt - we can edit text file right inside terminal (ctrl+O) to save and t
 mousepad - open a text editor outside of terminal like notepad
 ./filename.txt - to run or execute a file or script
 bash filename.txt - can run or execute a script without permission
+more filename.txt - show contents of file page by page instead showing the entire file at once. (space for next page, q to quit)
 less filename.txt - view file page by page (q to quit) (/ to find something, n for next of that searched keyword, q to quit)
 head filename.txt - read first 10 lines
 tail filename.txt - read last 10 lines
