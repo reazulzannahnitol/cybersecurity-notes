@@ -25,5 +25,5 @@ Spoof	- Faking an identity or information to deceive someone.
 daemon - a process that runs in the background
 DHCP - Automatically provides IP and other network settings.
 Netmask	- Defines which part of an IP address represents the network.
-Broadcast - address	Address used to send packets to all devices on a subnet.
+Broadcast - Address used to send packets to all devices on a subnet.
 MAC address -	Hardware/network interface identifier.
